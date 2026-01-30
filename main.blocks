@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="x6mJ`|.Ql@k,v$_Iy?[_" x="0" y="0"></block><block type="device_forever" id="6)=/~Q$]nL~].Vag+C#/" x="205" y="0"></block><block type="device_button_event" id="EP=Lws9BIY5p6Ok2o$1D" x="158" y="193"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="D1tvI))cnmM4I=LmiU5H"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field></block></statement></block><block type="device_button_event" id="F_CQB)l,#W2Yk:fFl=NU" x="158" y="509"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="zoT/w~GU:kTa[mC#7)lM"><field name="LEDS">`
+        # . # . # 
+        . # . # . 
+        # . # . # 
+        . # . # . 
+        # . # . #
+        `</field></block></statement></block><block type="device_button_event" id="KBzpCz3+a^8%jwT0}vtD" x="396" y="654"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="music_playable_play" id="#3YoalXU_]!3tSq?k!8J"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="2sk.AASWdD{]6gXQvD;|" disabled-reasons="pxt_automatic_disabled"><value name="melody"><shadow type="melody_editor" id=";0(`mn+lI+4G1Y0FiB6v"><field name="melody">"- - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="0zGt60m(F)-^=3X=%/qj" disabled-reasons="pxt_automatic_disabled"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow><block type="music_string_playable" id="gQEBG!x)f55VaI8Ap*Ah"><value name="melody"><shadow type="melody_editor" id="n7d!jsJr)I*a-aBgZ[)2"><field name="melody">"- - - - - - - - "</field></shadow><block type="melody_editor" id="S=a@4uevDry/^cH,c|qm"><field name="melody">"C5 A B G A F G E "</field></block></value><value name="bpm"><shadow type="math_number_minmax" id="2W[b:@!)9l3Ye2-kY}#x"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></block></value></block></statement></block></xml>
